@@ -1,0 +1,14 @@
+# Procesamiento de Video y Visión
+ultralytics
+opencv-python
+
+# Deep Learning (Core)
+torch
+torchvision
+
+# Procesamiento de Datos
+numpy
+pandas
+
+# Métricas y Utilidades
+scikit-learn
